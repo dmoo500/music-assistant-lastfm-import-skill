@@ -17,4 +17,4 @@ Download `SKILL.md` and place it in a `lastfm-history-import` folder in your AI 
 
 Ask your agent to import your Last.fm history into Music Assistant. Provider searches can take a long time, depending on the providers and number of artists; artist names are sent to the selected music services through Music Assistant.
 
-The comparison can flag possible duplicates but cannot identify every duplicate or distinguish all recordings. If a track cannot be matched, you can correct its search details and try again; it will not be imported unless a match is found.
+The comparison can flag possible duplicates but cannot identify every duplicate or distinguish all recordings. Provider searches are limited to 50 tracks per artist and provider, so some tracks may not be found. You can correct search details and try again; a track will not be imported unless a match is found.
