@@ -1,6 +1,6 @@
 # Last.fm history import skill
 
-Import your Last.fm listening history into Music Assistant with an AI agent that supports skills. The skill compares existing plays first and lets you choose whether to import unmatched tracks into statistics as non-playable history.
+Import your Last.fm listening history into Music Assistant with an AI agent that supports skills. The skill compares existing plays first and imports only tracks matched to your library or a music provider.
 
 ## Requirements
 
@@ -17,4 +17,4 @@ Download `SKILL.md` and place it in a `lastfm-history-import` folder in your AI 
 
 Ask your agent to import your Last.fm history into Music Assistant. Provider searches can take a long time, depending on the providers and number of artists; artist names are sent to the selected music services through Music Assistant.
 
-The comparison can flag possible duplicates but cannot identify every duplicate or distinguish all recordings. Unmatched plays are not playable, and some album, genre and duration statistics may be incomplete.
+The comparison can flag possible duplicates but cannot identify every duplicate or distinguish all recordings. If a track cannot be matched, you can correct its search details and try again; it will not be imported unless a match is found.
