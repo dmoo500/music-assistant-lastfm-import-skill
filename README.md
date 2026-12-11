@@ -13,7 +13,7 @@ Review the [Last.fm API terms](https://www.last.fm/api/tos), including the restr
 
 ## Install
 
-Download `SKILL.md` and place it in `~/.copilot/skills/lastfm-history-import/SKILL.md` for a personal GitHub Copilot skill. For other agents, follow their skill installation instructions.
+Download `SKILL.md` and place it in a `lastfm-history-import` folder in your AI agent's skills directory. The location depends on the agent; for example, Claude Code uses `~/.claude/skills/`, Codex uses `~/.agents/skills/`, and GitHub Copilot uses `~/.copilot/skills/`. Follow your agent's instructions to load or reload the skill.
 
 Ask your agent to import your Last.fm history into Music Assistant. Provider searches can take a long time, depending on the providers and number of artists; artist names are sent to the selected music services through Music Assistant.
 
